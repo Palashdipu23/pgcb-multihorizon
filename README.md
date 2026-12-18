@@ -1,7 +1,6 @@
 # Multi-Horizon Benchmark of Hybrid Deep Learning and Gradient-Boosting Models for PGCB Electricity Demand Forecasting
 
-Code for the paper *"Multi-Horizon Benchmark of Hybrid Deep Learning and Gradient-Boosting Models for
-Day-, Week- and Month-Ahead Electricity Demand Forecasting in Bangladesh Using PGCB Data"*.
+Code for the paper *"Benchmarking Hybrid Deep Learning and Gradient Boosting for Multi-Horizon Load Forecasting in Bangladesh"*.
 
 Eight CNN-based hybrid models (M1–M8) are compared with XGBoost, LightGBM, Ridge, DLinear, an MLP on the
 known-feature branch (K-MLP) and naive baselines for direct hourly forecasts of national PGCB demand at
