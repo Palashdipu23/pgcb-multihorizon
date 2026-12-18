@@ -124,8 +124,7 @@ for the earlier years; `<setting>` is `H24`, `HDA`, `H168`, `H720` (`_longON` / 
 
 ```bibtex
 @inproceedings{pgcb_multihorizon,
-  title  = {Multi-Horizon Benchmark of Hybrid Deep Learning and Gradient-Boosting Models for Day-, Week- and
-            Month-Ahead Electricity Demand Forecasting in Bangladesh Using PGCB Data},
+  title  = {Benchmarking Hybrid Deep Learning and Gradient Boosting for Multi-Horizon Load Forecasting in Bangladesh},
   author = {<Authors>},
   year   = {2026}
 }
