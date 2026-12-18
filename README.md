@@ -1,4 +1,4 @@
-# Multi-Horizon Benchmark of Hybrid Deep Learning and Gradient-Boosting Models for PGCB Electricity Demand Forecasting
+# Benchmarking Hybrid Deep Learning and Gradient Boosting for Multi-Horizon Load Forecasting in Bangladesh
 
 Code for the paper *"Benchmarking Hybrid Deep Learning and Gradient Boosting for Multi-Horizon Load Forecasting in Bangladesh"*.
 
