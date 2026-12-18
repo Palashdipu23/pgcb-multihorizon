@@ -160,7 +160,7 @@ def find_csv(path=None):
     here = os.path.dirname(os.path.abspath(__file__))
     cands = [os.path.join(here, "..", "data", n) for n in CSV_NAMES]   # repo layout: data/<csv>
     for n in CSV_NAMES:
-        cands += ["/kaggle/input/datasets/palashdas23/pgcb-original-data/" + n, n, "/mnt/user-data/uploads/" + n]
+        cands += [n, "/mnt/user-data/uploads/" + n]
     for c in cands:
         if os.path.exists(c):
             return c
@@ -1572,7 +1572,7 @@ def eid_analysis(test_df, col="ensemble_MW", eid_table=None):
 
 
 def load_shedding_analysis(test_df, shed_csv, col="ensemble_MW"):
-    """Needs the daily load-shedding series of reference [4] (Hossain et al., Data in Brief 2025)
+    """Needs the daily load-shedding series of reference [3] (Hossain et al., Data in Brief 2025)
     saved as a csv with columns 'date' and 'load_shedding_MW'."""
     if not shed_csv or not os.path.exists(shed_csv):
         print("load-shedding file not found -> skipped. Download the dataset of ref. [4] and pass its path.")
@@ -1876,7 +1876,7 @@ def param_count_table(split, cfg, ids):
 
 
 # =====================================================================================
-# 9. REVIEW ANALYSES (supervisor's review, Nov 2026): run from saved predictions, no training
+# 10. ADDITIONAL ANALYSES (pooled tests, weather lag, tuning gain): run from saved predictions, no training
 # =====================================================================================
 def _ens_ape(root, fold, setting, mid):
     f = f"{root}/{fold}/{setting}/{mid}/test_predictions.csv"
