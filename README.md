@@ -75,7 +75,7 @@ python scripts/run_all.py --steps tables          # rebuild tables from saved pr
 | Step (`--steps`) | What it does | Paper |
 | --- | --- | --- |
 | `audit` | outage detection, imputation fingerprints, holiday fix (Eid), MERRA-2 grid cells | Sec. IV-A, IV-B |
-| `tune` | optional: equal random-search budget (8 configs) per neural model | Sec. IV-D (sensitivity) |
+| `tune` | optional: default + 7 random configs per model and horizon, seed 43, validation only; sensitivity analysis, not used in any table | Sec. IV-D (sensitivity) |
 | `main` | M1–M8 + baselines, 5 seeds, 3 test years, 4 settings | Tables I–III |
 | `ablation` | M7 without graph / locality bias / station input, M2/M5 with station input | Table IV |
 | `longlag` | long-lag features switched on at 168 h and off at 720 h | Table V |
